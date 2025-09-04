@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main">
+        <div class="inner-box">
+             <h1 class="head">Password  Generator</h1>
+            <div class="row-1 d-flex justify-content-center">
+               
+     <input readonly type="text" id="inp">
+     <button class="copy-btn" onclick="copy()"><i class="fa-solid fa-copy"></i></button>
+     </div>
+     <div class="flex-opt" >
+         <div class="options ">
+        <label for=""><input type="checkbox" id="lower" checked style="margin-right:10px ;">Include Lowercase</label><br>
+        <label for=""><input type="checkbox" id="upper" checked style="margin-right:10px ;">Include Uppercase</label><br>
+        <label for=""><input type="checkbox" id="symbols" checked style="margin-right:10px;" >Include Special characters</label><br>
+        <label for=""><input type="checkbox" id="num" checked style="margin-right:10px">Include Numbers</label><br>
+    </div>
+    <div class="slider ">
+        <label for="length" >Password Length:</label>
+        <input type="number" name="" id="length" min="4" max="30" value="8" style="width: 40px; height: 30px; text-align: center;">
+        <input type="range" name="" id="lengthSlider" min="4" max="30" value="8">
+    </div>
+    </div>
+     <button class="gen" onclick="add()">Generate password</button>
+
+      
+     </div>
+</div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+    <script src="app.js"></script>
+</body>
+</html>
