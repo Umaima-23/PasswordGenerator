@@ -20,6 +20,7 @@ if(document.getElementById('num').checked )all+=num
 
 if(all===""){
     alert("Please select atleast one option")
+    return;
 }
 
 var lengthInput=document.getElementById('length').value
@@ -36,8 +37,14 @@ console.log(password);
 
 function copy() {
   if (password) {
+    navigator.clipboard.writeText(password)
+    .then(function(){
       alert("Password copied to clipboard ✅");
-    } else {
+    })
+    .catch(function(err){
+      console.error("failed to copy:",err)
+    })
+  } else {
     alert("No password generated yet ❌");
   }
 }
